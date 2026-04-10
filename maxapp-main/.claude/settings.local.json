@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs grep:*)",
+      "Bash(ls -la /e/maxapp-main/maxapp-main/backend/services/openai*)",
+      "Bash(xargs ls:*)",
+      "Bash(grep -E \"\\\\.py$\")",
+      "Read(//e/maxapp-main/maxapp-main/**)",
+      "Bash(venv/Scripts/pip show:*)",
+      "Bash(venv/Scripts/pip install:*)"
+    ]
+  }
+}

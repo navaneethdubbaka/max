@@ -1,0 +1,135 @@
+# --- OS ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Environment & secrets ---
+.env
+.env.*
+!.env.example
+!.env*.example
+backend/.env
+
+# --- Python ---
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+*.mo
+*.pot
+*.log
+instance/
+.webassets-cache
+.scrapy
+.ipynb_checkpoints
+profile_default/
+ipython_config.py
+.python-version
+__pypackages__/
+celerybeat-schedule
+celerybeat.pid
+*.sage.py
+.spyderproject
+.spyproject
+.ropeproject
+/site
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+cython_debug/
+
+# --- Node / JavaScript ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# --- Next.js (if used under any package) ---
+.next/
+out/
+next-env.d.ts
+
+# --- Expo / React Native ---
+.expo/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build/
+dist/
+
+# Generated native projects (Expo prebuild); remove these lines if you commit native dirs
+mobile/android/
+mobile/ios/
+
+# --- TypeScript ---
+*.tsbuildinfo
+
+# --- Testing & coverage ---
+coverage/
+.nyc_output/
+
+# --- IDEs & editors ---
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Docker & deploy ---
+.vercel
+
+# --- Local / duplicate app folder ---
+cannonapp/
+
+# --- Agent / temp clutter ---
+tmpclaude-*/
+tmpclaude-*
+*.apk
